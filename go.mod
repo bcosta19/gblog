@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/a-h/templ v0.3.1118
-	github.com/chromedp/cdproto v0.161.4
+	github.com/chromedp/cdproto v0.161.5
 	github.com/chromedp/chromedp v0.24.8
 	github.com/wneessen/go-mail v0.8.2
 	golang.org/x/crypto v0.61.0
